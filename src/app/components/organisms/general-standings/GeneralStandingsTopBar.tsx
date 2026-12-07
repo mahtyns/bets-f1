@@ -10,12 +10,16 @@ interface GeneralStandingsTopbar {
 }
 
 const GeneralStandingsTopBar = (props: GeneralStandingsTopbar) => {
-    const currentRound = props.rounds[0].round + 1;
-    const lastRound = props.rounds[0].totalRounds;
+    const first = props.rounds[0];
+
     return (
         <div className={`${props.mainClass}__topbar`}>
             <div className={`${props.mainClass}__topbar--left`}>
-                <div className={`${props.mainClass}__info`}>{`Round ${currentRound} / ${lastRound} · ${CHAMPIONSHIP_YEAR}`}</div>
+                {first && (
+                    <div className={`${props.mainClass}__info`}>
+                        {`Round ${first.round + 1} / ${first.totalRounds} · ${CHAMPIONSHIP_YEAR}`}
+                    </div>
+                )}
                 <Title title={mainPageContent.mainStandings.title} isH1={true} />
             </div>
             <div className={`${props.mainClass}__topbar--right`}>
