@@ -46,6 +46,6 @@ export const avatarTeams: Record<number, string> = {
     11: "cadillac",
 };
 
-export const CHAMPIONSHIP_YEAR = 2026;
+export const CHAMPIONSHIP_YEAR = 2027;
 export const CHAMPIONSHIP_NAME = "FIA FORMULA 1 WORLD CHAMPIONSHIP"
 export const TIMEZONE_MADRID = "Europe/Madrid"
